@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f0f0f0;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #1a1a2e;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+h2 {
+    color: #1a1a2e;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+input, select {
+    padding: 8px 10px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+}
+
+input:focus, select:focus {
+    border-color: #3a7bd5;
+    outline: none;
+}
+
+button[type="submit"] {
+    padding: 10px;
+    background-color: #3a7bd5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+button[type="submit"]:hover {
+    background-color: #2a5bb5;
+}
+
+#mensaje {
+    font-size: 14px;
+    font-weight: bold;
+    color: #2e7d32;
+    min-height: 20px;
+    margin-bottom: 12px;
+}
+
+#listaJugadores {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px 16px;
+    border-left: 6px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border: 2px solid #ddd;
+    border-left-width: 6px;
+}
+
+.tarjeta.seleccionada {
+    background-color: #e8f0fe;
+    border-color: #3a7bd5;
+}
+
+.tarjeta.facil   { border-left-color: #2e7d32; }
+.tarjeta.medio   { border-left-color: #f57c00; }
+.tarjeta.dificil { border-left-color: #c62828; }
+
+.tarjeta-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.tarjeta-nombre {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.tarjeta-detalle {
+    font-size: 13px;
+    color: #666;
+}
+
+.tarjeta-color {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid #ccc;
+    flex-shrink: 0;
+}
+
+.btnEliminar {
+    background-color: #c62828;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-left: 10px;
+    flex-shrink: 0;
+}
+
+.btnEliminar:hover {
+    background-color: #8e0000;
+}
+
+.tarjeta.desapareciendo {
+    opacity: 0;
+    transition: opacity 0.4s;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jugadores.js"></script>
+
+</head>
+<body>
+       <h1>Registro de Jugadores</h1>
+ 
+    <form id="formulario">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Nombre del jugador" required>
+ 
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" placeholder="Edad" min="1" max="99" required>
+ 
+        <label for="nivel">Nivel:</label>
+        <select id="nivel">
+            <option value="facil">Fácil</option>
+            <option value="medio">Medio</option>
+            <option value="dificil">Difícil</option>
+        </select>
+ 
+        <label for="color">Color favorito:</label>
+        <input type="color" id="color" value="#3a7bd5">
+ 
+        <button type="submit" id="btnAnadir">Añadir jugador</button>
+    </form>
+ 
+    <p id="mensaje"></p>
+ 
+    <h2>Jugadores registrados:</h2>
+    <ul id="listaJugadores"></ul>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="form.js"></script>
+</head>
+<body>
+
+    
+    <h1>Lista de Tareas</h1>
+ 
+    <form id="formulario">
+ 
+        <label for="titulo">Título:</label>
+        <input type="text" id="titulo" placeholder="Título de la tarea" required>
+ 
+        <label for="descripcion">Descripción:</label>
+        <input type="text" id="descripcion" placeholder="Descripción">
+ 
+        <label for="prioridad">Prioridad:</label>
+        <select id="prioridad">
+            <option value="baja">Baja</option>
+            <option value="media">Media</option>
+            <option value="alta">Alta</option>
+        </select>
+ 
+        <label for="tiempo">Tiempo límite (segundos):</label>
+        <input type="number" id="tiempo" placeholder="Ej: 30" min="1" required>
+ 
+        <button type="submit">Añadir tarea</button>
+ 
+    </form>
+ 
+    <p id="mensaje"></p>
+ 
+    <h2>Tareas activas:</h2>
+    <ul id="listaTareas"></ul>
+    
+</body>
+</html>

@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1a1a2e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 16px;
+}
+
+h1 {
+    color: #e0e0ff;
+    font-size: 26px;
+}
+
+
+#marcador {
+    display: flex;
+    gap: 30px;
+}
+
+.dato {
+    background-color: #16213e;
+    color: #e0e0ff;
+    border: 2px solid #0f3460;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.dato span {
+    color: #e94560;
+    margin-left: 6px;
+}
+
+
+#tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 100px);
+    grid-template-rows: repeat(4, 100px);
+    gap: 10px;
+    background-color: #16213e;
+    padding: 16px;
+    border-radius: 12px;
+    border: 3px solid #0f3460;
+}
+
+
+.carta {
+    width: 100px;
+    height: 100px;
+    background-color: #0f3460;
+    border: 3px solid #16213e;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    cursor: pointer;
+    color: #e0e0ff;
+    font-weight: bold;
+    user-select: none;
+}
+
+
+.carta.volteada {
+    background-color: #1a3a6e;
+    border-color: #e0e0ff;
+}
+
+
+.carta.encontrada {
+    background-color: #1b5e20;
+    border-color: #00cc66;
+    cursor: default;
+}
+
+
+.carta.error {
+    background-color: #7f0000;
+    border-color: #e94560;
+}
+
+
+#btnNueva {
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #0f3460;
+    color: #e0e0ff;
+    border: 2px solid #e94560;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#btnNueva:hover {
+    background-color: #e94560;
+    color: white;
+}
